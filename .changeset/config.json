@@ -2,7 +2,7 @@
   "$schema": "../node_modules/@changesets/config/schema.json",
   "access": "public",
   "changelog": [
-    "@changesets/changelog-github",
-    { "repo": "kachkaev/occasionner", "disableThanks": true }
+    "./changelog.mjs",
+    { "repo": "kachkaev/occasionner", "authorsWithoutThanks": ["kachkaev"] }
   ]
 }
